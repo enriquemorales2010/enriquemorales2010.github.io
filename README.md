@@ -8,7 +8,8 @@ Power Platform.
 ## Contenido del sitio
 - Navegación fija con acceso rápido a cada sección y modo claro/oscuro
 - Hero con métricas clave estilo panel de control (años de experiencia, % de mejora, etc.)
-- Servicios para empresas (dashboards, automatización y talleres, con precios referenciales)
+- Portada enfocada en servicios para empresas (dashboards, apps Power Platform, agentes de IA y talleres, con precios referenciales), galería de Power BI y contacto
+- `perfil.html`: perfil profesional completo (habilidades, experiencia, educación, proyectos, idiomas y CV)
 - Habilidades agrupadas en tarjetas (Datos y BI, Power Platform, Cloud, otras herramientas)
 - Experiencia laboral completa
 - Educación y certificaciones
