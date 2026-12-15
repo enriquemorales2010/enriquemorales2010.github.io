@@ -828,3 +828,7 @@ h3 {
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+.services .bento-grid {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
