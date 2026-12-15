@@ -809,26 +809,3 @@ h3 {
     padding: 1.25rem;
   }
 }
-
-/* Servicios para empresas */
-
-.services .section-subtitle {
-  margin-top: 0;
-}
-
-.service-price {
-  margin: 0.8rem 0 0;
-  font-weight: 600;
-  color: var(--accent);
-  font-size: 0.95rem;
-}
-
-.service-note {
-  margin: 1rem 0;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.services .bento-grid {
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-}
